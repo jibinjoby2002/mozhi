@@ -1,0 +1,17 @@
+# Fibonacci series
+1 a il vekkuka
+1 b il vekkuka
+10 n il vekkuka
+
+parayu "Fibonacci series:"
+parayu a
+parayu b
+
+2 i il vekkuka
+avarthikkuka i < n
+    a + b c il vekkuka
+    parayu c
+    b a il vekkuka
+    c b il vekkuka
+    i + 1 i il vekkuka
+avasanam

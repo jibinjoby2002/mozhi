@@ -1,0 +1,10 @@
+1 i il vekkuka
+
+parayu "Starting loop:"
+
+avarthikkuka i <= 5
+    parayu i
+    i + 1 i il vekkuka
+avasanam
+
+parayu "Loop finished!"
